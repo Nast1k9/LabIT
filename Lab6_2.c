@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h> //6_2
 void main(){
     int a, b;
     printf("first number: ");
