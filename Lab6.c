@@ -1,4 +1,4 @@
-#include <stdio.h> //6_1
+#include <stdio.h>
 
 void main(){
     printf("Бе бе бе\n");
